@@ -21,7 +21,7 @@ while True:
             break
 
         elif sum in lose_sum:
-            print("You lose!")
+            print("You lose!!")
             break
 
         else:
